@@ -1,0 +1,15 @@
+meta {
+  name: 5
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:8080/checkin/:bilhete
+  body: none
+  auth: inherit
+}
+
+params:path {
+  bilhete: 80004
+}

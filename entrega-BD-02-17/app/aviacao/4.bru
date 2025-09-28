@@ -1,0 +1,31 @@
+meta {
+  name: 4
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:8080/compra/:voo
+  body: json
+  auth: inherit
+}
+
+params:path {
+  voo: 3340
+}
+
+body:json {
+  {
+    "nif_cliente": "123456789",
+    "bilhetes": [
+      {
+        "nome_passageiro": "Pedro Nunes",
+        "classe": "primeira"
+      },
+      {
+        "nome_passageiro": "Andrei Barb",
+        "classe": "segunda"
+      }
+    ]
+  }
+}
